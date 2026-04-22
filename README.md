@@ -1,4 +1,4 @@
-//# Assignment2Question1.java
+//Question1.java
 import java.util.*;
 
 class Bin1{
