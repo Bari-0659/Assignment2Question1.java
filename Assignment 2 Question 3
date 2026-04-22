@@ -1,0 +1,31 @@
+import java.util.*;
+
+class B3{
+
+static String bin(int n){
+
+String s="";
+
+while(n>0)
+{
+int r=n%2;
+s=r+s;
+n=n/2;
+}
+
+return s;
+}
+
+public static void main(String a[]){
+
+Scanner x=new Scanner(System.in);
+
+System.out.println("Enter num");
+int n=x.nextInt();
+
+String ans=bin(n);
+
+System.out.println("Ans="+ans);
+
+}
+}
